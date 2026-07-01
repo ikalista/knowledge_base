@@ -1,0 +1,1 @@
+GAE（Generalized Advantage Estimation）是TD和蒙特卡洛方法的结合体，但相比于两者，GAE新增了γ（Gamma）这一折扣因子超参数。通过引入Gamma，GAE可以在TD(γ=0)和蒙特卡洛(γ=1)之间平滑调节，从而在偏差和方差之间取得更好的权衡。
